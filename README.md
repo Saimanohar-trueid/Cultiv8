@@ -9,7 +9,6 @@
 ![Hibernate](https://img.shields.io/badge/Hibernate-JPA-yellreen)
 ![API](https://img.shields.io/badge/API-OpenWeatherMap-orange)
 
-![Logo](https://github.com/Saimanohar-trueid/Cultiv8)
 
 ## Table of Contents
 
