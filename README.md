@@ -90,26 +90,10 @@ Install Project Into Your Device
   http://localhost:8080/farm
 ```
 
-    
-## Documentation
-
-[Project Tittle Cultiv8 ](https://drive.google.com/file/d/1kH-WCFrIiqUMDn6PV3HR5xoWZdLGfplg/view?usp=sharing)(click here)
-
-
-## API Reference
-  Document will be present in this location ()
+## ## Documentation  && API Reference
+  Document will be present in this location /docs
  
-#### Get all items
 
-```http
- https://openweathermap.org/api
-```
-
-| Api Key | Type     | Description                |
-| :-------- | :------- | :------------------------- |
-| `d7a1a243f4df6a7fac09ca7c05aaeecc` | `string` | Use openweather Api to Get Live weather Update If  dosen't Work Use Your Api Key And Paste weather Controller |
-
-![App Screenshot](https://github.com/GauravPatilGR/HOMESTEADERINDIA-Spring-Boot-Java-Project/assets/123281827/5f2096f4-7631-47ec-8272-2d04a9e14bd7)
 
 ## Features
 
@@ -120,5 +104,3 @@ Install Project Into Your Device
 - Easy DataCollection 
 - Generate PDF or Excel File Report
 
-## YoutubeOverview
-[![Video](https://img.youtube.com/vi/JlvKlv1fBp0/maxresdefault.jpg)](https://www.youtube.com/watch?v=JlvKlv1fBp0)
